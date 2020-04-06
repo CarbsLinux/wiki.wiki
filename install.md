@@ -1,3 +1,5 @@
+Title: Install
+
 Installation Instructions
 =========================
 
