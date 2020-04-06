@@ -11,33 +11,26 @@ Enabling Services
 
 Services start immediately when you enable them, and run by default on boot.
 
-<pre><code>
-$ ln -s /etc/sv/acpid /var/service
-</code></pre>
+
+    $ ln -s /etc/sv/acpid /var/service
 
 
 Disabling a service
 -------------------
 
-<pre><code>
-$ unlink /var/service/acpid
-</code></pre>
+    $ unlink /var/service/acpid
 
 
 Starting a service
 ------------------
 
-<pre><code>
-$ sv start acpid
-</code></pre>
+    $ sv start acpid
 
 
 Stopping a service
 ------------------
 
-<pre><code>
-$ sv stop acpid
-</code></pre>
+    $ sv stop acpid
 
 
 More
